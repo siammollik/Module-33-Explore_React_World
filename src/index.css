@@ -53,6 +53,9 @@
 body {
   margin: 0;
 }
+#root{
+margin-left: 10px;
+}
 h1,
 h2 {
   font-family: var(--heading);
@@ -95,4 +98,14 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+
+.flags{
+  height: 40px;
+}
+
+.countries{
+  display: grid;
+  grid-template-columns: 3;
 }
